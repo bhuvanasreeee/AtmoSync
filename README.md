@@ -112,6 +112,11 @@ Current Progress
 - Sensor readings successfully inserted into the SENSOR_READINGS table.
 - Mock commodity pricing data prepared and inserted into the COMMODITY_PRICES table.
 - Verified sensor readings and commodity pricing records using Snowflake SQL queries.
+- Kafka consumer connected to Snowflake successfully.
+- Sensor readings inserted into the Snowflake SENSOR_READINGS table.
+- End-to-end sensor data ingestion tested successfully.
+- Sensor records verified using SQL queries in Snowflake.
+- Mock commodity pricing data stored and verified in Snowflake.
 
 Future Development
 
