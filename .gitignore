@@ -218,3 +218,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dbt virtual environment and generated files
+dbt_venv/
+target/
+dbt_packages/
+logs/
+
+# dbt
+/dbt_venv/
+**/target/
+**/dbt_packages/
+**/logs/
+
+#dbt virtual environment
+dbt_venv/
