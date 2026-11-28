@@ -117,6 +117,12 @@ Current Progress
 - End-to-end sensor data ingestion tested successfully.
 - Sensor records verified using SQL queries in Snowflake.
 - Mock commodity pricing data stored and verified in Snowflake.
+- Configured dbt sources for the AtmoSync raw Snowflake data.
+- Defined the `ATMOSYNC_DB` database and `RAW` schema in the dbt source configuration.
+- Registered `SENSOR_READINGS` as a dbt source.
+- Registered `COMMODITY_PRICES` as a dbt source.
+- Successfully validated the dbt project using `dbt parse`.
+- Verified both source tables using `dbt ls --resource-type source`.
 
 Future Development
 

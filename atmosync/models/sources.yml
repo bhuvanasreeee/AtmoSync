@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: atmosync_raw
+    database: ATMOSYNC_DB
+    schema: RAW
+    description: "Raw data tables for the AtmoSync project"
+
+    tables:
+      - name: SENSOR_READINGS
+        description: "Raw sensor readings from refrigerated containers"
+
+      - name: COMMODITY_PRICES
+        description: "Commodity prices collected from different markets"
