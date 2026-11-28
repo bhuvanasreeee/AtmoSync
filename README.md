@@ -123,6 +123,11 @@ Current Progress
 - Registered `COMMODITY_PRICES` as a dbt source.
 - Successfully validated the dbt project using `dbt parse`.
 - Verified both source tables using `dbt ls --resource-type source`.
+- Created a dbt staging model for sensor readings.
+- Used the raw SENSOR_READINGS source table from Snowflake.
+- Cleaned sensor data by selecting required columns and standardizing column names.
+- Filtered records with missing container IDs and timestamps.
+- Successfully executed the staging model and created the RAW.STG_SENSOR_READINGS view in Snowflake.
 
 Future Development
 
