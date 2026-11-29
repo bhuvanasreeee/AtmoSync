@@ -128,6 +128,11 @@ Current Progress
 - Cleaned sensor data by selecting required columns and standardizing column names.
 - Filtered records with missing container IDs and timestamps.
 - Successfully executed the staging model and created the RAW.STG_SENSOR_READINGS view in Snowflake.
+- Created `container_routes.csv` seed data with container IDs, origins, destinations, routes, and commodities.
+- Successfully loaded the container route seed data into the Snowflake `RAW.CONTAINER_ROUTES` table using dbt.
+- Created the intermediate model `int_sensor_readings_with_routes.sql` to join sensor readings with container route information.
+- Successfully executed the intermediate model and created the `RAW.INT_SENSOR_READINGS_WITH_ROUTES` view in Snowflake.
+- Added `not_null` data tests for the intermediate model and successfully passed all 5 tests.
 
 Future Development
 

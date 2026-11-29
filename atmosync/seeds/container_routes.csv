@@ -1,0 +1,4 @@
+container_id,origin,destination,route_name,commodity
+CONTAINER-001,Vijayawada,Tirupati,Route-A,Apple
+CONTAINER-002,Vijayawada,Chennai,Route-B,Banana
+CONTAINER-003,Tirupati,Bengaluru,Route-C,Tomato

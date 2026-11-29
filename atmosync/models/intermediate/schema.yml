@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: int_sensor_readings_with_routes
+    description: "Sensor readings combined with container route information"
+
+    columns:
+      - name: container_id
+        description: "Unique identifier of the container"
+        data_tests:
+          - not_null
+
+      - name: reading_timestamp
+        description: "Timestamp of the sensor reading"
+        data_tests:
+          - not_null
+
+      - name: temperature_c
+        data_tests:
+          - not_null
+
+      - name: humidity_percent
+        data_tests:
+          - not_null
+
+      - name: vibration_level
+        data_tests:
+          - not_null
