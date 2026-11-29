@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_commodity_prices
+    description: "Cleaned commodity price data from Snowflake"
+    columns:
+      - name: commodity_id
+        data_tests:
+          - not_null
+
+      - name: market_name
+        data_tests:
+          - not_null
+
+      - name: price
+        data_tests:
+          - not_null
+
+      - name: currency
+        data_tests:
+          - not_null
+
+      - name: unit
+        data_tests:
+          - not_null
+
+      - name: price_timestamp
+        data_tests:
+          - not_null

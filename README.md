@@ -133,6 +133,13 @@ Current Progress
 - Created the intermediate model `int_sensor_readings_with_routes.sql` to join sensor readings with container route information.
 - Successfully executed the intermediate model and created the `RAW.INT_SENSOR_READINGS_WITH_ROUTES` view in Snowflake.
 - Added `not_null` data tests for the intermediate model and successfully passed all 5 tests.
+- Created the dbt staging model `stg_commodity_prices`.
+- Connected the model to the raw `COMMODITY_PRICES` table in Snowflake.
+- Cleaned commodity IDs and market names using TRIM().
+- Filtered records with missing required fields and non-positive prices.
+- Successfully created the `RAW.STG_COMMODITY_PRICES` view in Snowflake.
+- Added six `not_null` data tests and successfully passed all six tests.
+- Verified all six commodity price records in Snowflake.
 
 Future Development
 
