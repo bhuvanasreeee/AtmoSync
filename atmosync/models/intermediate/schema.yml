@@ -43,3 +43,10 @@ models:
           - not_null:
               config:
                 where: "data_quality_status = 'MAPPED'"
+                
+  - name: int_spoilage_arbitrage
+    description: "Evaluates shipment rerouting opportunities using spoilage risk, travel feasibility, and estimated revenue"
+    columns:
+      - name: container_id
+        data_tests:
+          - not_null
