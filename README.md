@@ -140,6 +140,15 @@ Current Progress
 - Successfully created the `RAW.STG_COMMODITY_PRICES` view in Snowflake.
 - Added six `not_null` data tests and successfully passed all six tests.
 - Verified all six commodity price records in Snowflake.
+## Spoilage Risk and Arbitrage Analytics
+
+AtmoSync uses dbt models to combine the latest container sensor readings with route information and illustrative commodity spoilage assumptions.
+
+The `int_container_spoilage_risk` model estimates remaining quality hours using temperature and humidity deviations.
+
+The `int_spoilage_arbitrage` model combines spoilage risk, alternative-market distance, estimated travel time, transport cost, and commodity prices to evaluate potential rerouting opportunities.
+
+**Note:** Spoilage parameters, route distances, travel times, transport costs, and mock prices are illustrative demo assumptions. They are not validated scientific predictions or live market data.
 
 Future Development
 

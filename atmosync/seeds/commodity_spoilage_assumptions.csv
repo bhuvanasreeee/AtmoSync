@@ -1,0 +1,4 @@
+commodity,reference_temp_c,reference_humidity_percent,base_quality_window_hours,temp_penalty_hours_per_c,humidity_penalty_hours_per_percent
+Apple,10,85,72,2,0.5
+Banana,14,90,48,3,0.5
+Tomato,12,85,36,2.5,0.5

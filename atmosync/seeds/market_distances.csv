@@ -1,0 +1,6 @@
+origin_market,alternative_market,distance_km,estimated_travel_hours,transport_cost_inr
+Vijayawada,Tirupati,410,8,2000
+Vijayawada,Chennai,275,5,1500
+Vijayawada,Bengaluru,635,12,3500
+Tirupati,Chennai,135,3,1000
+Tirupati,Bengaluru,250,5,1500

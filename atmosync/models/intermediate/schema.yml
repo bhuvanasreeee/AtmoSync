@@ -3,15 +3,12 @@ version: 2
 models:
   - name: int_sensor_readings_with_routes
     description: "Sensor readings combined with container route information"
-
     columns:
       - name: container_id
-        description: "Unique identifier of the container"
         data_tests:
           - not_null
 
       - name: reading_timestamp
-        description: "Timestamp of the sensor reading"
         data_tests:
           - not_null
 
@@ -26,3 +23,23 @@ models:
       - name: vibration_level
         data_tests:
           - not_null
+
+  - name: int_container_spoilage_risk
+    description: "Container spoilage risk estimates using illustrative commodity assumptions"
+    columns:
+      - name: container_id
+        data_tests:
+          - not_null
+
+      - name: data_quality_status
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['MAPPED', 'UNMAPPED_COMMODITY']
+
+      - name: estimated_remaining_quality_hours
+        data_tests:
+          - not_null:
+              config:
+                where: "data_quality_status = 'MAPPED'"
