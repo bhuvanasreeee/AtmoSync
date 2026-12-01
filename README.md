@@ -141,6 +141,17 @@ Current Progress
 - Added six `not_null` data tests and successfully passed all six tests.
 - Verified all six commodity price records in Snowflake.
 ## Spoilage Risk and Arbitrage Analytics
+## – Apache Superset Dashboard Setup
+
+- Installed and configured Apache Superset using Docker Desktop.
+- Connected Apache Superset to the AtmoSync Snowflake database.
+- Verified access to the RAW tables and dbt views.
+- Created the `int_spoilage_arbitrage` dataset.
+- Created the first table chart: AtmoSync - Spoilage Arbitrage Opportunities.
+- Created and saved the AtmoSync Micro-Climate Analytics Dashboard.
+- Rebuilt and tested the updated commodity price staging and spoilage arbitrage models.
+
+Note: Commodity prices and related calculations currently use illustrative demo data. Additional dashboard visualizations and integration work are planned for the remaining Week 4 tasks.
 
 AtmoSync uses dbt models to combine the latest container sensor readings with route information and illustrative commodity spoilage assumptions.
 

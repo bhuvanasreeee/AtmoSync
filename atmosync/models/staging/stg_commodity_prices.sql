@@ -8,8 +8,19 @@ WITH source_data AS (
 cleaned_data AS (
 
     SELECT
-        TRIM(COMMODITY_ID) AS commodity_id,
-        TRIM(MARKET_NAME) AS market_name,
+        INITCAP(TRIM(COMMODITY_ID)) AS commodity_id,
+
+        TRIM(
+            REGEXP_REPLACE(
+                MARKET_NAME,
+                '\\s+MARKETS?$',
+                '',
+                1,
+                0,
+                'i'
+            )
+        ) AS market_name,
+
         PRICE AS price,
         CURRENCY AS currency,
         UNIT AS unit,
