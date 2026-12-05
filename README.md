@@ -193,6 +193,27 @@ Note: Sensor readings are simulated, and spoilage estimates are model-based calc
 - Added both visualizations to the AtmoSync Micro-Climate Analytics Dashboard.
 - Verified that both charts are visible.
 
+
+### Automated dbt Execution and Notifications
+
+- Created a batch script named `run_dbt.bat` to automate dbt execution.
+- Configured automated execution of staging and intermediate dbt models in Snowflake.
+- Created a PowerShell notification script named `notify_dbt.ps1`.
+- Integrated success and failure notification handling with the dbt execution script.
+- Recorded notification timestamps, execution status and log details in `logs/notification.log`.
+- Configured a daily execution task using Windows Task Scheduler.
+- Tested successful dbt execution and verified automatic success notification logging.
+- Tested success and failure notification scenarios.
+
+Note: Notifications are currently recorded locally in the project log. Email and Slack delivery are not configured.
+
+### Future Development
+
+- Configure external email or Slack alerts, where access is available.
+- Perform final pipeline testing and query optimization.
+- Complete project documentation and architecture details.
+- Prepare final dashboard screenshots and project demonstration.
+
 Future Development
 
 - Snowflake data storage.
