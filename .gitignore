@@ -233,3 +233,5 @@ logs/
 
 #dbt virtual environment
 dbt_venv/
+# Apache Superset source repository (separate project)
+/superset/

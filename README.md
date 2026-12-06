@@ -214,6 +214,16 @@ Note: Notifications are currently recorded locally in the project log. Email and
 - Complete project documentation and architecture details.
 - Prepare final dashboard screenshots and project demonstration.
 
+### Pipeline Testing and Data Quality Improvements
+
+- Reviewed the dbt staging and intermediate SQL models.
+- Improved spoilage-risk data quality validation by checking both reference temperature and reference humidity.
+- Rebuilt the corrected `int_container_spoilage_risk` model successfully in Snowflake.
+- Executed all 12 dbt data tests successfully with no failures.
+- Performed a full dbt build, including models, seeds and data tests.
+- Verified that all 22 build operations completed successfully.
+- Updated `.gitignore` to exclude the separate Apache Superset source repository.
+
 Future Development
 
 - Snowflake data storage.

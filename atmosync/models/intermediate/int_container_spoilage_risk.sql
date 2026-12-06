@@ -76,8 +76,9 @@ combined_data AS (
 SELECT
     *,
     CASE
-    WHEN commodity IS NULL
-      OR reference_temp_c IS NULL
+        WHEN commodity IS NULL
+        OR reference_temp_c IS NULL
+        OR reference_humidity_percent IS NULL
     THEN 'UNMAPPED_COMMODITY'
     ELSE 'MAPPED'
     END AS data_quality_status,
